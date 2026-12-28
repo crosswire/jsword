@@ -98,6 +98,22 @@ public class VersificationsMapperTest {
         doTest(SYNODAL, "Ps.49.1", KJVA, "Ps.50.0-Ps.50.1");
     }
 
+    @Test
+    public void testSynodalPsalm12Verse6() throws NoSuchVerseException {
+        doTest(SYNODAL, "Ps.12.6", KJVA, "Ps.13.5-Ps.13.6");
+        doTest(KJVA, "Ps.13.5", SYNODAL, "Ps.12.6");
+        doTest(KJVA, "Ps.13.6", SYNODAL, "Ps.12.6");
+        doTest(KJVA, "Ps.12.6", SYNODAL, "Ps.11.7");
+    }
+
+    @Test
+    public void testCatholicHosea12() throws NoSuchVerseException {
+        doTest(CATHOLIC, "Hos.12.2", KJVA, "Hos.12.1");
+        doTest(CATHOLIC2, "Hos.12.15", KJVA, "Hos.12.14");
+        doTest(KJVA, "Hos.12.1", CATHOLIC, "Hos.12.2");
+        doTest(KJVA, "Hos.1.1", CATHOLIC2, "Hos.1.1");
+    }
+
     /**
      * Tests that we can resolve an entire passage
      * 
